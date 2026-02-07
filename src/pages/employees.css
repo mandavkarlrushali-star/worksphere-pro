@@ -1,0 +1,6 @@
+.employees-page{padding:15px;background:#f4f6f9;font-family:Arial,sans-serif}
+.add-employee, .filter{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.add-employee input, .add-employee select, .filter select{padding:8px;border-radius:5px;border:1px solid #ccc}
+.add-employee button{padding:8px 12px;background:#16a34a;color:white;border:none;border-radius:5px;cursor:pointer}
+.employees-table table{width:100%;border-collapse:collapse;background:white;border-radius:10px;overflow:hidden}
+.employees-table th, .employees-table td{padding:10px;border-bottom:1px solid #e5e7eb;text-align:left}
